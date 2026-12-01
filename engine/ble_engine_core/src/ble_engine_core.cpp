@@ -10,7 +10,7 @@
 // NEXT: Add -fno-exceptions flag to event-bus/job-scheduler through this project, ecs already has 
 // the -fno-exceptions flag.
 // NEXT: Figure out a way to not have all engine compile flags bleed to libraries as could cause
-// warning clutter and issues. But still have option to add to libraries, think somewhere in CMakeLists.txt
+// warning clutter and issues, such as the compiler warning for event_bus.hpp. But still have option to add to libraries, think somewhere in CMakeLists.txt
 // can add flags for specific libraries with add_subdirectory?
 // NEXT: Wire up job_scheduler/EventBus/ECS don't know how going to wire them up though just yet. Test with 
 // a standalone project, design the sdk, mostly because don't know how the ecs and event-bus header
